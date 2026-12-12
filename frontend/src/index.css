@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+*{
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.sidebar .active{
+    background-color: #3b82f6;
+    color: white;
+}
+
+.popup {
+    transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.popup.show {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.popup.hide {
+    transform: translateY(-150%);
+    opacity: 0;
+}
