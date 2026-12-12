@@ -2,12 +2,11 @@ const express = require("express");
 const cors = require("cors");
 const nodemailer = require("nodemailer");
 const mongoose = require("mongoose");
+require("dotenv").config();
 
 const app = express();
 
-// mail = gavas47306@kosave.com
-
-mongoose.connect("mongodb+srv://smartking00001_db_user:I6Zzh8XvgewxcAcV@cluster0.pp9h1cy.mongodb.net/bulkmail").then(() => {
+mongoose.connect(process.env.MONGO_URI).then(() => {
     console.log("db connected");
 }).catch((err) => {
     console.log("failed");
