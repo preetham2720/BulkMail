@@ -34,7 +34,7 @@ function Composeright(props){
         props.setmailbody(false)
         setbutton(true)
         setpopup(false)
-        axios.post("http://localhost:8000/send",{subject:subject,recipient:recipientval,body:body}).
+        axios.post("https://bulk-mail-nine-kappa.vercel.app/send",{subject:subject,recipient:recipientval,body:body}).
         then((data) => {
             if(data.data){
                 setmailstatus(true)

@@ -6,7 +6,7 @@ function Historytable(Prop){
     const [currentpage,setcurrentpage] = useState(1);
 
     useEffect(() => {
-        axios.get("http://localhost:8000/get/maillist").
+        axios.get("https://bulk-mail-nine-kappa.vercel.app/get/maillist").
         then((data) => {
             setrecipient(data.data)
         })
